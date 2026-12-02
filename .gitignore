@@ -1,0 +1,15 @@
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Pester / test output
+testResults.xml
+coverage.xml
+
+# Relatórios gerados pelo firewall_audit.ps1
+firewall_audit_*.html
+firewall_audit_*.csv
+reports/
